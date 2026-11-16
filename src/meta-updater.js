@@ -2,7 +2,7 @@ const VERSION_REGEX = /(@version\s+)(\d+\.\d+\.\d+)/;
 
 export function readVersion(contents) {
   const match = contents.match(VERSION_REGEX);
-  if (!match) throw new Error("No @version found in user.css");
+  if (!match) throw new Error("No @version found in user.js");
   return match[2];
 }
 

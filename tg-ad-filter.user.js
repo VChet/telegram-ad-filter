@@ -20,7 +20,7 @@
 
 /* jshint esversion: 11 */
 
-//#region src/DOM.ts
+// src/DOM.ts
 const globalStyles = `
   .advertisement {
     padding: 0.5rem 1rem;
@@ -125,11 +125,9 @@ function handleMessageNode(node, adWords) {
 		node.classList.add("has-advertisement");
 	});
 }
-//#endregion
-//#region package.json
+// package.json
 var version = "1.5.1";
-//#endregion
-//#region src/configs.ts
+// src/configs.ts
 const title = document.createElement("div");
 title.innerHTML = `
   Telegram Ad Filter Settings
@@ -151,8 +149,7 @@ const settingsConfig = {
 		default: "https://raw.githubusercontent.com/VChet/telegram-ad-filter/master/blacklist.json"
 	} }
 };
-//#endregion
-//#region src/fetch.ts
+// src/fetch.ts
 function isValidURL(payload) {
 	try {
 		if (typeof payload !== "string") return false;
@@ -192,8 +189,7 @@ async function fetchLists(urlsString) {
 	}
 	return [...resultSet];
 }
-//#endregion
-//#region src/index.ts
+// src/index.ts
 (async () => {
 	GM_addStyle(globalStyles);
 	let adWords = [];
@@ -233,7 +229,6 @@ async function fetchLists(urlsString) {
 				}
 				break;
 			case node.TEXT_NODE:
-			default: break;
 		}
 	}
 	function mutationHandler(mutationRecords) {
@@ -245,4 +240,3 @@ async function fetchLists(urlsString) {
 		attributeFilter: ["class"]
 	});
 })();
-//#endregion
