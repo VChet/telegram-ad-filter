@@ -1,0 +1,9 @@
+minimumReleaseAge: 0
+minimumReleaseAgeExcludePrune: true
+
+trustPolicy: no-downgrade
+pmOnFail: ignore
+
+ignoreScripts: true
+shellEmulator: true
+packages: [.]
